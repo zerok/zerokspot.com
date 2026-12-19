@@ -1,9 +1,11 @@
 ---
-title: "Good bye Graz! Hello Klagenfurt!"
 date: "2026-12-19T22:30:00+01:00"
+incoming:
+- url: https://chaos.social/@zerok/117815150274277099
 tags:
 - klagenfurt
 - graz
+title: Good bye Graz! Hello Klagenfurt!
 ---
 
 In [July 2009](https://zerokspot.com/weblog/2009/07/30/back-and-in-graz/) I moved from Klagenfurt to Graz in order to start at my first job after leaving University. This November, 17 years later, my time in Graz has come to an end. I had a wonderful time there and I grew to absolutely love the city. With a population of around 300,000 it is large but still manageable with its beautiful parks and an amazing infrastructure. 
