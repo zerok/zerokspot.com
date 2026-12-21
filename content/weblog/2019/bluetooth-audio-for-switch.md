@@ -28,6 +28,6 @@ include Bluetooth Audio support but you can at least get around this
 shortcoming until a new iteration of the console gets released.
 
 [ga]: https://www.kickstarter.com/projects/humanthings/genki-bluetooth-audio-for-the-nintendo-switch
-[qc]: https://www.bose.com/en_us/products/headphones/over_ear_headphones/quietcomfort-35-wireless-ii.html
+[qc]: https://support.bose.com/article/quietcomfort-35-ii-specifications
 [conn]: https://itunes.apple.com/us/app/bose-connect/id1046510029
 [wg]: https://wargroove.com/
