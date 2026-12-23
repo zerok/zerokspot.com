@@ -1,10 +1,12 @@
 ---
-title: "iA Writer feels just right for me"
+date: "2026-12-23T18:39:00+01:00"
+incoming:
+- url: https://chaos.social/@zerok/117837724614310389
 tags:
 - writing
 - ai
 - macos
-date: "2026-12-23T18:39:00+01:00"
+title: iA Writer feels just right for me
 ---
 
 For a long time, [iA Writer](https://ia.net/writer) has been one of the tools that I have used on and off for writing my blog posts here and for other Markdown-based content. Over the years I've tried a lot of tools but I keep returning to Writer because it allows me to focus much better than anything else.
